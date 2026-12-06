@@ -42,6 +42,8 @@ choose, and no secrets are shipped in the app.
 
 ## Install
 
+#### A Video tutorial will be arriving soon for install process on macOS
+
 Download the latest `.dmg` from
 [Releases](https://github.com/ElyOgl/texnap/releases), open it, and drag
 **texnap** to Applications. Apple Silicon (M-series) only for now — an Intel /
